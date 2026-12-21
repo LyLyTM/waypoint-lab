@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waypoint-lab"
+version = "0.1.0"
+description = "Exact finite analogue of Waypoint gap-affine DNA alignment certificates: certified interior waypoints, tile-envelope guards, displaced-run splits, modulo-period contraction"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["waypoint_lab"]
